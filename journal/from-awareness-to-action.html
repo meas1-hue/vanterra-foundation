@@ -108,5 +108,6 @@
 label();
 for(const b of document.querySelectorAll('.copy')){b.addEventListener('click',async()=>{const t=b.closest('.prompt').querySelector('pre').textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>{b.textContent='Copy'},2000)})}}
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "989f0dc8df3f4d868e3d7a8f20887c5a"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

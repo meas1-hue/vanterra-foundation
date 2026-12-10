@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy | Vanterra Foundation</title>
 <meta name="claude:search" content="Vanterra Foundation website: a green, multi-page nonprofit-style site with a journal of environmental articles, a civic action guide for contacting US representatives, and a public giving ledger. Deep forest greens, layered landscape illustrations, serif headings.">
-<meta name="description" content="Vanterra Foundation&#x27;s privacy policy: no cookies, no analytics, no tracking, and only standard server logs.">
+<meta name="description" content="Vanterra Foundation&#x27;s privacy policy: no cookies, no tracking, only privacy-friendly visit counts and standard server logs.">
 <meta property="og:title" content="Privacy | Vanterra Foundation">
-<meta property="og:description" content="Vanterra Foundation&#x27;s privacy policy: no cookies, no analytics, no tracking, and only standard server logs.">
+<meta property="og:description" content="Vanterra Foundation&#x27;s privacy policy: no cookies, no tracking, only privacy-friendly visit counts and standard server logs.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#123a2a">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -52,7 +52,7 @@
       <h2>What this site does not do</h2>
       <ul>
         <li>No cookies.</li>
-        <li>No analytics, advertising or tracking scripts.</li>
+        <li>No advertising and no tracking scripts. Visit counts use Cloudflare Web Analytics, which sets no cookies and does not identify visitors.</li>
         <li>No third-party fonts, embeds or social media widgets. Everything on these pages is served from our own server.</li>
         <li>No forms that collect your personal information.</li>
       </ul>
@@ -64,7 +64,7 @@
       <p>If you write to us, we use your message and address only to reply and to handle your request. We do not sell or share them.</p>
       <h2>Changes</h2>
       <p>If this policy changes, we will update this page and the date below.</p>
-      <p class="meta" style="color:var(--muted)">Last updated: December 9, 2026.</p>
+      <p class="meta" style="color:var(--muted)">Last updated: December 10, 2026.</p>
     </div>
   </div>
 </section>
@@ -92,5 +92,6 @@
 label();
 for(const b of document.querySelectorAll('.copy')){b.addEventListener('click',async()=>{const t=b.closest('.prompt').querySelector('pre').textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch(e){b.textContent='Select and copy'}setTimeout(()=>{b.textContent='Copy'},2000)})}}
 </script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "989f0dc8df3f4d868e3d7a8f20887c5a"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
